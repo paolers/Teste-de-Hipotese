@@ -1,0 +1,1 @@
+O projeto em questão faz parte do curso EBA Analista - Formação completa de Renata Biaggi, e consiste em um exercício a respeito de teste de hipóteses de médias em conjunto com uma simples análise exploratória de dados em python.
